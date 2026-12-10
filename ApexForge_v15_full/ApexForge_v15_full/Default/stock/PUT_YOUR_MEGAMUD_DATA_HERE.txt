@@ -1,0 +1,2 @@
+Copy your MegaMUD stock data into this folder: Rooms.md and all the .mp path files.
+Extra packs go in sibling folders: Default\winterhawk, Default\mudrev, Default\paramud.
